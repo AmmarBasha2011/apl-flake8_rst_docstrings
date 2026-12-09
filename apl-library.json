@@ -1,20 +1,20 @@
 {
-  "name": "flake8_rst_docstrings",
-  "package": "flake8-rst-docstrings",
-  "version": "1.0.0",
-  "title": "مكتبة flake8_rst_docstrings — مكتبة flake8_rst_docstrings للغة APL للغة APL",
-  "description": "مكتبة flake8_rst_docstrings للغة APL. كلمات عربية للغة APL تلف حزمة flake8_rst_docstrings.",
-  "entry": "flake8_rst_docstrings_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flake8-rst-docstrings"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flake8_rst_docstrings"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flake8_rst_docstrings"
+ "name": "flake8_rst_docstrings",
+ "package": "flake8-rst-docstrings",
+ "version": "1.0.0",
+ "title": "مكتبة flake8_rst_docstrings للغة APL",
+ "description": "مكتبة flake8_rst_docstrings للغة APL. كلمات عربية للغة APL تلف حزمة flake8_rst_docstrings.",
+ "entry": "flake8_rst_docstrings_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flake8-rst-docstrings"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flake8_rst_docstrings"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flake8_rst_docstrings"
 }
